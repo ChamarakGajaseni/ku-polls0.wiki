@@ -1,4 +1,4 @@
-##Process
+## Process
 
 The application will be implemented in 4 iterations. Each iteration has a duration of one week. 
 
