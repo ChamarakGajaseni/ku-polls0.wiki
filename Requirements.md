@@ -8,6 +8,3 @@ total.
  4. Each poll has a publication date (start date) & is visible only on or after this date.
  5. Poll questions and choices can be added or changed using the admin interface.
 Features not implemented in this iteration:
-
-* we will not implement any authentication and, as a result, will not track who has replied to which poll question.
-* hence, a user cannot change a previously submitted poll choice, although he can submit another choice
