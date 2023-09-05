@@ -8,4 +8,4 @@ total.
  4. Each poll has a publication date (start date) & is visible only on or after this date.
  5. Poll questions and choices can be added or changed using the admin interface.
 
-NOTE: the requirements above may change according to differents iterations
+**NOTE : THE REQUIREMENTS ABOVE MAY CHANGE ACCORDING TO DIFFERENTS ITERATIONS**
