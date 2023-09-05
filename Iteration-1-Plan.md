@@ -15,8 +15,11 @@ A workable web app that displays poll questions and allows visitors to select a 
 2. The application displays the total number of "votes" for each choice in a poll. The outcomes are persistent across restarts.
 
 ## Acceptance Criteria
- (to be written)
-
+1. Display website with poll questions containing multiple-choice answers.
+2. Visitors can vote in each poll questions and count the total votes
+3. Total votes must be visible
+4. every questions have a published date
+5. User that registered as an Admin can edit the question in the website
 
 ## Tasks
 All tasks were recorded on the [Project Board for Iteration 1](https://github.com/users/ChamarakGajaseni/projects/1).
