@@ -13,4 +13,4 @@ also externalize data for security and portability.
 2. improve the navigation and page layout (add back button , view without voting link and removes vote again link).
 
 ## Tasks
-All tasks were recorded on the [Project Board for Iteration 2](https://github.com/users/ChamarakGajaseni/projects/1).
+All tasks were recorded on the [Project Board for Iteration 2](https://github.com/users/ChamarakGajaseni/projects/2).
